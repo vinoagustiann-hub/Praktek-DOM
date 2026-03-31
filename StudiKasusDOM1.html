@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="tekss1" placeholder="Masukkan Username">  <br>
+    <input type="password" id="tekss2" placeholder="Masukkan Password"> <br>
+    <button id="tekan" onclick="TekanDisini()">Log In</button> <br>
+
+    <script>
+    let status = navigator.onLine
+
+    function TekanDisini() {
+       if (status) {
+        alert("Proses Log In");
+       } else {
+        alert("Harap konek ke internet");
+       }
+    }
+</script>
+</body>
+</html>
+ <!-- let status = navigator.online;
+        
+        if(status) {
+         let Nama = prompt("masukkan nama");
+         let Usia = prompt("masukkan usia");
+         let Kelas = prompt("masukkan kelas");
+
+         alert ("Selamat datang di web" + nama);
+        } else {
+         alert ("Harap konek ke dalam internet");
+        } -->
